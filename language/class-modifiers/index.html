@@ -165,6 +165,18 @@
   <style data-ko-local-style="true">html[lang="ko"] body {
   word-break: keep-all;
 }
+
+ul.nav.collapse:not(.show) {
+  display: none;
+}
+
+ul.nav.collapse.show {
+  display: block;
+}
+
+button.nav-link.collapsible {
+  cursor: pointer;
+}
 </style>
 </head>
   <body class>
@@ -1233,5 +1245,26 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
         </div>
       </footer>
     </div>
-  </body>
+  <script data-ko-nav-toggle="true">document.addEventListener('click', (event) => {
+  const button = event.target.closest('button.nav-link.collapsible[data-target]');
+  if (!button) return;
+
+  const target = document.querySelector(button.getAttribute('data-target'));
+  if (!target) return;
+
+  event.preventDefault();
+  event.stopImmediatePropagation();
+
+  const isOpen = target.classList.toggle('show');
+  button.classList.toggle('collapsed', !isOpen);
+  button.setAttribute('aria-expanded', String(isOpen));
+}, true);
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('#side-menu button.collapsible[data-target]').forEach((button) => {
+    button.setAttribute('type', 'button');
+  });
+});
+</script>
+</body>
 </html>
