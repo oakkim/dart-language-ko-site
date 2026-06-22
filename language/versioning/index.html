@@ -938,5 +938,114 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+  <script data-ko-enhance="true">
+(function () {
+  if (window.__koEnhance) return;
+  window.__koEnhance = true;
+
+  var THEME_KEY = 'theme';
+  var ORDER = ['light-mode', 'dark-mode', 'auto-mode'];
+  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function currentTheme() {
+    return window.localStorage.getItem(THEME_KEY) || 'light-mode';
+  }
+
+  function applyTheme(theme) {
+    var b = document.body;
+    b.classList.remove('light-mode', 'dark-mode', 'auto-mode');
+    if (theme === 'auto-mode') {
+      b.classList.add('auto-mode', prefersDark.matches ? 'dark-mode' : 'light-mode');
+    } else {
+      b.classList.add(theme);
+    }
+    syncThemeUI(theme);
+  }
+
+  function themeButtons() {
+    var sw = document.getElementById('theme-switcher');
+    return sw ? sw.querySelectorAll('#theme-switcher-content li > button') : [];
+  }
+
+  function syncThemeUI(theme) {
+    var btns = themeButtons();
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('aria-selected', String(ORDER[i] === theme));
+    }
+    var sw = document.getElementById('theme-switcher');
+    var icon = sw && sw.querySelector('.dropdown-button .material-symbols');
+    if (icon) {
+      icon.textContent = theme === 'dark-mode' ? 'dark_mode'
+        : theme === 'auto-mode' ? 'night_sight_auto' : 'light_mode';
+    }
+  }
+
+  function closeAllDropdowns() {
+    var open = document.querySelectorAll('.dropdown[data-expanded="true"]');
+    for (var i = 0; i < open.length; i++) {
+      open[i].setAttribute('data-expanded', 'false');
+      var b = open[i].querySelector('.dropdown-button');
+      if (b) b.setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  // 테마 버튼 wiring
+  var tbtns = themeButtons();
+  for (var i = 0; i < tbtns.length; i++) {
+    (function (idx) {
+      tbtns[idx].addEventListener('click', function (e) {
+        e.preventDefault();
+        var theme = ORDER[idx] || 'light-mode';
+        window.localStorage.setItem(THEME_KEY, theme);
+        applyTheme(theme);
+        closeAllDropdowns();
+      });
+    })(i);
+  }
+  syncThemeUI(currentTheme());
+
+  // auto-mode 일 때 시스템 테마 변경 반영
+  prefersDark.addEventListener('change', function () {
+    if (currentTheme() === 'auto-mode') applyTheme('auto-mode');
+  });
+
+  // 드롭다운 열기/닫기 (테마/사이트 스위처 공용)
+  var ddButtons = document.querySelectorAll('.dropdown > .dropdown-button');
+  for (var j = 0; j < ddButtons.length; j++) {
+    ddButtons[j].addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var dd = this.closest('.dropdown');
+      var willOpen = dd.getAttribute('data-expanded') !== 'true';
+      closeAllDropdowns();
+      dd.setAttribute('data-expanded', String(willOpen));
+      this.setAttribute('aria-expanded', String(willOpen));
+    });
+  }
+
+  // 바깥 클릭 / ESC 로 닫기
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.dropdown')) closeAllDropdowns();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    closeAllDropdowns();
+    document.body.classList.remove('open_menu');
+    var mt = document.getElementById('menu-toggle');
+    if (mt) mt.setAttribute('aria-expanded', 'false');
+  });
+
+  // 모바일 메뉴(목차) 토글
+  var menuToggle = document.getElementById('menu-toggle');
+  if (menuToggle) {
+    menuToggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var open = document.body.classList.toggle('open_menu');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+  }
+})();
+</script>
 </body>
 </html>
