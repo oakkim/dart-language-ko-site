@@ -759,7 +759,7 @@ button.nav-link.collapsible {
                     <div class="code-block-body">
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">switch</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>number</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Constant pattern matches if 1 == number.</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 상수 패턴은 1 == number 일 때 매칭된다.</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">1</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">one</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
@@ -777,8 +777,8 @@ button.nav-link.collapsible {
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">const</span><span> </span><span>a</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">a</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">const</span><span> </span><span>b</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">b</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">switch</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>obj</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// List pattern [a, b] matches obj first if obj is a list with two fields,</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// then if its fields match the constant subpatterns 'a' and 'b'.</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 리스트 패턴 [a, b]는 obj가 두 필드를 가진 리스트이면 먼저 매치되고,</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 그다음 필드가 상수 서브패턴 'a'와 'b'에 매칭되면.</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">[</span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">]</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$a</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">, </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$b</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
@@ -799,9 +799,9 @@ button.nav-link.collapsible {
                     <div class="code-block-body">
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">var</span><span> </span><span>numList</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">[</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">1</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">2</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">3</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">]</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// List pattern [a, b, c] destructures the three elements from numList...</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 리스트 패턴 [a, b, c] 는 numList 에서 세 요소를 구조 분해한다...</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">var</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">[</span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>c</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">]</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span>numList</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ...and assigns them to new variables.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ...그리고 새 변수에 할당한다.</span></span>
 </span><span class="line"><span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>a</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">+</span><span> </span><span>b</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">+</span><span> </span><span>c</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span></code></pre>
                       <!--@copy_button data={"buttonText":null,"toCopy":null,"classes":[],"title":"Copy code to clipboard"}-->
@@ -850,7 +850,7 @@ button.nav-link.collapsible {
                   <div class="code-block-wrapper language-dart">
                     <div class="code-block-body">
                       <span class="code-block-language" title="언어: dart">dart</span>
-                      <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Declares new variables a, b, and c.</span></span>
+                      <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 새 변수 a, b, c 를 선언한다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">var</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">[</span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>c</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">]</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">str</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">[</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">1</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">2</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">]</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span></code></pre>
                       <!--@copy_button data={"buttonText":null,"toCopy":null,"classes":[],"title":"Copy code to clipboard"}-->
@@ -870,8 +870,8 @@ button.nav-link.collapsible {
                     <div class="code-block-body">
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">var</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">left</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">right</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
-</span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span><span> </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Swap.</span></span>
-</span><span class="line"><span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$a</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);"> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$b</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span><span> </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Prints "right left".</span></span>
+</span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span><span> </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 교환.</span></span>
+</span><span class="line"><span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$a</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);"> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$b</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span><span> </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// "right left" 출력.</span></span>
 </span></code></pre>
                       <!--@copy_button data={"buttonText":null,"toCopy":null,"classes":[],"title":"Copy code to clipboard"}-->
                       <button class="text-button icon-button copy-button hidden" title="코드를 클립보드에 복사"><span class="material-symbols" aria-hidden="true" translate="no">content_copy</span></button>
@@ -894,17 +894,17 @@ button.nav-link.collapsible {
                     <div class="code-block-body">
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">switch</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>obj</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Matches if 1 == obj.</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 1 == obj 이면 매치된다.</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">1</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">one</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Matches if the value of obj is between the</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// constant values of 'first' and 'last'.</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// obj 의 값이 사이에 있으면 매칭된다</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 'first' 와 'last' 의 상수 값.</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">&gt;=</span><span> </span><span>first</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">&amp;&amp;</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">&lt;=</span><span> </span><span>last</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">in range</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Matches if obj is a record with two fields,</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// then assigns the fields to 'a' and 'b'.</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// obj가 두 필드를 가진 record이면 매치되고,</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 그다음 필드를 'a'와 'b'에 할당한다.</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">var</span><span> </span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">var</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">a = </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$a</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">, b = </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">$b</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
@@ -955,9 +955,9 @@ button.nav-link.collapsible {
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">switch</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>pair</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">if</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span>a</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">&gt;</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">First element greater</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
-</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// If false, prints nothing and exits the switch.</span></span>
+</span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// false 이면 아무것도 출력하지 않고 switch 를 빠져나간다.</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">when</span><span> </span><span>a</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">&gt;</span><span> </span><span>b</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
-</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// If false, prints nothing but proceeds to next case.</span></span>
+</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// false 면 아무것도 출력하지 않고 다음 case 로 진행한다.</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">First element greater</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">case</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>a</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>b</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">print</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">First element not greater</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
@@ -1052,7 +1052,7 @@ button.nav-link.collapsible {
                     <div class="code-block-body">
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">final</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span><span>name</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">:</span><span>age</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span></span>
-</span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">getData</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span><span> </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// For example, return (name: 'doug', age: 25);</span></span>
+</span><span class="line"><span><span>    </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">getData</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span><span> </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 예를 들어, return (name: 'doug', age: 25);</span></span>
 </span></code></pre>
                       <!--@copy_button data={"buttonText":null,"toCopy":null,"classes":[],"title":"Copy code to clipboard"}-->
                       <button class="text-button icon-button copy-button hidden" title="코드를 클립보드에 복사"><span class="material-symbols" aria-hidden="true" translate="no">content_copy</span></button>
@@ -1293,6 +1293,10 @@ document.addEventListener('DOMContentLoaded', () => {
     return window.localStorage.getItem(THEME_KEY) || 'light-mode';
   }
 
+  function isDark() {
+    return document.body.classList.contains('dark-mode');
+  }
+
   function applyTheme(theme) {
     var b = document.body;
     b.classList.remove('light-mode', 'dark-mode', 'auto-mode');
@@ -1386,6 +1390,99 @@ document.addEventListener('DOMContentLoaded', () => {
       var open = document.body.classList.toggle('open_menu');
       menuToggle.setAttribute('aria-expanded', String(open));
     });
+  }
+
+  // ---- DartPad 인라인 임베드 (실행 가능한 예제 자동 삽입, 스크롤 시 lazy-load) ----
+  function injectDartPadStyle() {
+    if (document.getElementById('ko-dartpad-style')) return;
+    var css = ''
+      + '.ko-dartpad{margin:0 0 1.5rem;border:1px solid var(--site-outline-variant,#e0e0e0);'
+      + 'border-radius:var(--site-radius,.45rem);overflow:hidden;background:var(--site-inset-bgColor,#f9fafb)}'
+      + '.ko-dartpad-bar{display:flex;align-items:center;gap:.4rem;padding:.4rem .7rem;font-size:.8rem;'
+      + 'font-family:var(--site-ui-fontFamily,sans-serif);color:var(--site-base-fgColor-alt,#6a6f71);'
+      + 'background:var(--site-raised-bgColor,#edf0f2)}'
+      + '.ko-dartpad-bar .material-symbols{font-size:1rem}'
+      + '.ko-dartpad-frame{display:block;width:100%;height:420px;border:0}'
+      + '@media (max-width:600px){.ko-dartpad-frame{height:520px}}';
+    var s = document.createElement('style');
+    s.id = 'ko-dartpad-style';
+    s.textContent = css;
+    document.head.appendChild(s);
+  }
+
+  function isRunnable(code) {
+    return /\bvoid\s+main\s*\(/.test(code) || /\bmain\s*\(\s*\)\s*(async\s*)?\{/.test(code);
+  }
+
+  function loadDartPad(mount) {
+    if (mount.getAttribute('data-loaded') === 'true') return;
+    mount.setAttribute('data-loaded', 'true');
+    var code = mount.__code;
+    var theme = isDark() ? 'dark' : 'light';
+
+    var bar = document.createElement('div');
+    bar.className = 'ko-dartpad-bar';
+    bar.innerHTML = '<span class="material-symbols" aria-hidden="true" translate="no">play_circle</span>'
+      + '<span>DartPad 에서 직접 실행해 보세요</span>';
+
+    var iframe = document.createElement('iframe');
+    iframe.className = 'ko-dartpad-frame';
+    iframe.setAttribute('loading', 'lazy');
+    iframe.title = 'DartPad';
+    iframe.src = 'https://dartpad.dev/?embed=true&run=false&theme=' + theme;
+
+    var sent = false;
+    function onMsg(ev) {
+      if (ev.source !== iframe.contentWindow) return;
+      if (ev.data && ev.data.type === 'ready' && !sent) {
+        sent = true;
+        iframe.contentWindow.postMessage(
+          { type: 'sourceCode', sourceCode: { 'main.dart': code } }, '*');
+      }
+    }
+    window.addEventListener('message', onMsg);
+
+    mount.appendChild(bar);
+    mount.appendChild(iframe);
+  }
+
+  function setupDartPads() {
+    var wrappers = document.querySelectorAll('.code-block-wrapper.language-dart');
+    var mounts = [];
+    for (var k = 0; k < wrappers.length; k++) {
+      var w = wrappers[k];
+      var pre = w.querySelector('pre.opal');
+      if (!pre) continue;
+      var code = pre.textContent;
+      if (!isRunnable(code)) continue;
+      if (w.nextElementSibling && w.nextElementSibling.classList.contains('ko-dartpad')) continue;
+      var mount = document.createElement('div');
+      mount.className = 'ko-dartpad';
+      mount.setAttribute('data-loaded', 'false');
+      mount.__code = code;
+      w.parentNode.insertBefore(mount, w.nextSibling);
+      mounts.push(mount);
+    }
+    if (!mounts.length) return;
+    injectDartPadStyle();
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries, obs) {
+        for (var n = 0; n < entries.length; n++) {
+          if (!entries[n].isIntersecting) continue;
+          obs.unobserve(entries[n].target);
+          loadDartPad(entries[n].target);
+        }
+      }, { rootMargin: '300px' });
+      mounts.forEach(function (m) { io.observe(m); });
+    } else {
+      mounts.forEach(loadDartPad);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupDartPads);
+  } else {
+    setupDartPads();
   }
 })();
 </script>

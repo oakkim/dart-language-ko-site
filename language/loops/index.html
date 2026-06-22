@@ -1350,6 +1350,10 @@ document.addEventListener('DOMContentLoaded', () => {
     return window.localStorage.getItem(THEME_KEY) || 'light-mode';
   }
 
+  function isDark() {
+    return document.body.classList.contains('dark-mode');
+  }
+
   function applyTheme(theme) {
     var b = document.body;
     b.classList.remove('light-mode', 'dark-mode', 'auto-mode');
@@ -1443,6 +1447,99 @@ document.addEventListener('DOMContentLoaded', () => {
       var open = document.body.classList.toggle('open_menu');
       menuToggle.setAttribute('aria-expanded', String(open));
     });
+  }
+
+  // ---- DartPad 인라인 임베드 (실행 가능한 예제 자동 삽입, 스크롤 시 lazy-load) ----
+  function injectDartPadStyle() {
+    if (document.getElementById('ko-dartpad-style')) return;
+    var css = ''
+      + '.ko-dartpad{margin:0 0 1.5rem;border:1px solid var(--site-outline-variant,#e0e0e0);'
+      + 'border-radius:var(--site-radius,.45rem);overflow:hidden;background:var(--site-inset-bgColor,#f9fafb)}'
+      + '.ko-dartpad-bar{display:flex;align-items:center;gap:.4rem;padding:.4rem .7rem;font-size:.8rem;'
+      + 'font-family:var(--site-ui-fontFamily,sans-serif);color:var(--site-base-fgColor-alt,#6a6f71);'
+      + 'background:var(--site-raised-bgColor,#edf0f2)}'
+      + '.ko-dartpad-bar .material-symbols{font-size:1rem}'
+      + '.ko-dartpad-frame{display:block;width:100%;height:420px;border:0}'
+      + '@media (max-width:600px){.ko-dartpad-frame{height:520px}}';
+    var s = document.createElement('style');
+    s.id = 'ko-dartpad-style';
+    s.textContent = css;
+    document.head.appendChild(s);
+  }
+
+  function isRunnable(code) {
+    return /\bvoid\s+main\s*\(/.test(code) || /\bmain\s*\(\s*\)\s*(async\s*)?\{/.test(code);
+  }
+
+  function loadDartPad(mount) {
+    if (mount.getAttribute('data-loaded') === 'true') return;
+    mount.setAttribute('data-loaded', 'true');
+    var code = mount.__code;
+    var theme = isDark() ? 'dark' : 'light';
+
+    var bar = document.createElement('div');
+    bar.className = 'ko-dartpad-bar';
+    bar.innerHTML = '<span class="material-symbols" aria-hidden="true" translate="no">play_circle</span>'
+      + '<span>DartPad 에서 직접 실행해 보세요</span>';
+
+    var iframe = document.createElement('iframe');
+    iframe.className = 'ko-dartpad-frame';
+    iframe.setAttribute('loading', 'lazy');
+    iframe.title = 'DartPad';
+    iframe.src = 'https://dartpad.dev/?embed=true&run=false&theme=' + theme;
+
+    var sent = false;
+    function onMsg(ev) {
+      if (ev.source !== iframe.contentWindow) return;
+      if (ev.data && ev.data.type === 'ready' && !sent) {
+        sent = true;
+        iframe.contentWindow.postMessage(
+          { type: 'sourceCode', sourceCode: { 'main.dart': code } }, '*');
+      }
+    }
+    window.addEventListener('message', onMsg);
+
+    mount.appendChild(bar);
+    mount.appendChild(iframe);
+  }
+
+  function setupDartPads() {
+    var wrappers = document.querySelectorAll('.code-block-wrapper.language-dart');
+    var mounts = [];
+    for (var k = 0; k < wrappers.length; k++) {
+      var w = wrappers[k];
+      var pre = w.querySelector('pre.opal');
+      if (!pre) continue;
+      var code = pre.textContent;
+      if (!isRunnable(code)) continue;
+      if (w.nextElementSibling && w.nextElementSibling.classList.contains('ko-dartpad')) continue;
+      var mount = document.createElement('div');
+      mount.className = 'ko-dartpad';
+      mount.setAttribute('data-loaded', 'false');
+      mount.__code = code;
+      w.parentNode.insertBefore(mount, w.nextSibling);
+      mounts.push(mount);
+    }
+    if (!mounts.length) return;
+    injectDartPadStyle();
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries, obs) {
+        for (var n = 0; n < entries.length; n++) {
+          if (!entries[n].isIntersecting) continue;
+          obs.unobserve(entries[n].target);
+          loadDartPad(entries[n].target);
+        }
+      }, { rootMargin: '300px' });
+      mounts.forEach(function (m) { io.observe(m); });
+    } else {
+      mounts.forEach(loadDartPad);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupDartPads);
+  } else {
+    setupDartPads();
   }
 })();
 </script>

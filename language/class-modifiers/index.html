@@ -804,11 +804,11 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">import</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">a.dart</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Error: `Vehicle` can't be instantiated because</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// it is marked as `abstract`.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 에러: `Vehicle` 은 인스턴스화될 수 없다, 왜냐하면</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `abstract`로 표시되어 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span>myVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be extended.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 확장될 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Car</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">extends</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>passengers</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">4</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
@@ -818,7 +818,7 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
 </span><span class="line"><span><span>  </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
 </span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be implemented.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 구현될 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">MockVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">implements</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">@override</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">void</span><span> </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">moveForward</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>meters</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
@@ -885,17 +885,17 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">import</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">a.dart</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be constructed.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 생성할 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span>myVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be extended.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 확장될 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">base</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Car</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">extends</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>passengers</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">4</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ...</span></span>
 </span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` can't be implemented in a different library because</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// it is marked with `base`.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` 은 다른 라이브러리에서 구현될 수 없다, 왜냐하면</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `base`로 표시되어 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">base</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">MockVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">implements</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">@override</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">void</span><span> </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">moveForward</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
@@ -953,17 +953,17 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">import</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">a.dart</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be constructed.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 생성할 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span>myVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` can't be extended in a different library because</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// it is marked with `interface`.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 에러: `Vehicle`은 다른 라이브러리에서 확장될 수 없다, 왜냐하면</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `interface` 로 표시되어 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Car</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">extends</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>passengers</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">4</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ...</span></span>
 </span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be implemented.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 구현될 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">MockVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">implements</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">@override</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">void</span><span> </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">moveForward</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>meters</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
@@ -1037,18 +1037,18 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
                       <span class="code-block-language" title="언어: dart">dart</span>
                       <pre class="opal" tabindex="0"><code><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">import</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">a.dart</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Can be constructed.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 생성할 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span>myVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` can't be extended in a different library</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// because it is marked `final`.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` 은 다른 라이브러리에서 확장할 수 없다</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `final` 로 표시되어 있기 때문이다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Car</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">extends</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>passengers</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">4</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ...</span></span>
 </span><span class="line"><span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` can't be implemented in a different library because</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// it is marked `final`.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` 은 다른 라이브러리에서 구현될 수 없다, 왜냐하면</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `final`로 표시되어 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">MockVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">implements</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">@override</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">void</span><span> </span><span style="color: rgba(98, 0, 238, 1.0); --opal-dark-color: rgba(181, 129, 255, 1.0);">moveForward</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">int</span><span> </span><span>meters</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
@@ -1100,19 +1100,19 @@ mixin 또는 mixin class를 <a href="../mixins/">mixin으로 사용</a>합니다
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">class</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Bicycle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">extends</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">}</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: `Vehicle` can't be instantiated because</span></span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// it is marked `sealed` and therefore, implicitly abstract.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 에러: `Vehicle`은 인스턴스화될 수 없다, 왜냐하면</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `sealed` 로 표시되어 있어 암묵적으로 추상이다.</span></span>
 </span><span class="line"><span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span>myVehicle</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
-</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// Subclasses of a sealed class can be instantiated unless also restricted.</span></span>
+</span><span class="line"><span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// sealed 클래스의 서브클래스는 마찬가지로 제한되지 않는 한 인스턴스화할 수 있다.</span></span>
 </span><span class="line"><span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span>myCar</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Car</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">;</span></span>
 </span><span class="line"><span style="user-select: none; -webkit-user-select: none">​</span>
 </span><span class="line"><span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">extension</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">VehicleSounds</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">on</span><span> </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Vehicle</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>  </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">String</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">get</span><span> </span><span>sound</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
-</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: The switch does not exhaustively account for</span></span>
-</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// all possible objects of type `Vehicle`.</span></span>
-</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// In this example, a `Vehicle` with a run-time type of `Bicycle`</span></span>
-</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// would not match any of the cases.</span></span>
+</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// ERROR: switch 가 모든 경우를 빠짐없이 다루지 않는다</span></span>
+</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// `Vehicle` 타입의 모든 가능한 객체.</span></span>
+</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 이 예제에서, 런타임 타입이 `Bicycle`인 `Vehicle`은</span></span>
+</span><span class="line"><span><span>    </span><span style="color: rgba(89, 97, 110, 1.0); --opal-dark-color: rgba(139, 149, 167, 1.0);">// 어떤 case 에도 매치되지 않는다.</span></span>
 </span><span class="line"><span><span>    </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">return</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">switch</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">this</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">{</span></span>
 </span><span class="line"><span><span>      </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Car</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=&gt;</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">vroom</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span></span>
 </span><span class="line"><span><span>      </span><span style="color: rgba(20, 107, 205, 1.0); --opal-dark-color: rgba(107, 177, 255, 1.0);">Truck</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">(</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">)</span><span> </span><span style="color: rgba(189, 35, 20, 1.0); --opal-dark-color: rgba(255, 137, 126, 1.0);">=&gt;</span><span> </span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">VROOOOMM</span><span style="color: rgba(12, 112, 100, 1.0); --opal-dark-color: rgba(28, 218, 197, 1.0);">'</span><span style="color: rgba(25, 28, 34, 1.0); --opal-dark-color: rgba(220, 220, 220, 1.0);">,</span></span>
@@ -1279,6 +1279,10 @@ document.addEventListener('DOMContentLoaded', () => {
     return window.localStorage.getItem(THEME_KEY) || 'light-mode';
   }
 
+  function isDark() {
+    return document.body.classList.contains('dark-mode');
+  }
+
   function applyTheme(theme) {
     var b = document.body;
     b.classList.remove('light-mode', 'dark-mode', 'auto-mode');
@@ -1372,6 +1376,99 @@ document.addEventListener('DOMContentLoaded', () => {
       var open = document.body.classList.toggle('open_menu');
       menuToggle.setAttribute('aria-expanded', String(open));
     });
+  }
+
+  // ---- DartPad 인라인 임베드 (실행 가능한 예제 자동 삽입, 스크롤 시 lazy-load) ----
+  function injectDartPadStyle() {
+    if (document.getElementById('ko-dartpad-style')) return;
+    var css = ''
+      + '.ko-dartpad{margin:0 0 1.5rem;border:1px solid var(--site-outline-variant,#e0e0e0);'
+      + 'border-radius:var(--site-radius,.45rem);overflow:hidden;background:var(--site-inset-bgColor,#f9fafb)}'
+      + '.ko-dartpad-bar{display:flex;align-items:center;gap:.4rem;padding:.4rem .7rem;font-size:.8rem;'
+      + 'font-family:var(--site-ui-fontFamily,sans-serif);color:var(--site-base-fgColor-alt,#6a6f71);'
+      + 'background:var(--site-raised-bgColor,#edf0f2)}'
+      + '.ko-dartpad-bar .material-symbols{font-size:1rem}'
+      + '.ko-dartpad-frame{display:block;width:100%;height:420px;border:0}'
+      + '@media (max-width:600px){.ko-dartpad-frame{height:520px}}';
+    var s = document.createElement('style');
+    s.id = 'ko-dartpad-style';
+    s.textContent = css;
+    document.head.appendChild(s);
+  }
+
+  function isRunnable(code) {
+    return /\bvoid\s+main\s*\(/.test(code) || /\bmain\s*\(\s*\)\s*(async\s*)?\{/.test(code);
+  }
+
+  function loadDartPad(mount) {
+    if (mount.getAttribute('data-loaded') === 'true') return;
+    mount.setAttribute('data-loaded', 'true');
+    var code = mount.__code;
+    var theme = isDark() ? 'dark' : 'light';
+
+    var bar = document.createElement('div');
+    bar.className = 'ko-dartpad-bar';
+    bar.innerHTML = '<span class="material-symbols" aria-hidden="true" translate="no">play_circle</span>'
+      + '<span>DartPad 에서 직접 실행해 보세요</span>';
+
+    var iframe = document.createElement('iframe');
+    iframe.className = 'ko-dartpad-frame';
+    iframe.setAttribute('loading', 'lazy');
+    iframe.title = 'DartPad';
+    iframe.src = 'https://dartpad.dev/?embed=true&run=false&theme=' + theme;
+
+    var sent = false;
+    function onMsg(ev) {
+      if (ev.source !== iframe.contentWindow) return;
+      if (ev.data && ev.data.type === 'ready' && !sent) {
+        sent = true;
+        iframe.contentWindow.postMessage(
+          { type: 'sourceCode', sourceCode: { 'main.dart': code } }, '*');
+      }
+    }
+    window.addEventListener('message', onMsg);
+
+    mount.appendChild(bar);
+    mount.appendChild(iframe);
+  }
+
+  function setupDartPads() {
+    var wrappers = document.querySelectorAll('.code-block-wrapper.language-dart');
+    var mounts = [];
+    for (var k = 0; k < wrappers.length; k++) {
+      var w = wrappers[k];
+      var pre = w.querySelector('pre.opal');
+      if (!pre) continue;
+      var code = pre.textContent;
+      if (!isRunnable(code)) continue;
+      if (w.nextElementSibling && w.nextElementSibling.classList.contains('ko-dartpad')) continue;
+      var mount = document.createElement('div');
+      mount.className = 'ko-dartpad';
+      mount.setAttribute('data-loaded', 'false');
+      mount.__code = code;
+      w.parentNode.insertBefore(mount, w.nextSibling);
+      mounts.push(mount);
+    }
+    if (!mounts.length) return;
+    injectDartPadStyle();
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries, obs) {
+        for (var n = 0; n < entries.length; n++) {
+          if (!entries[n].isIntersecting) continue;
+          obs.unobserve(entries[n].target);
+          loadDartPad(entries[n].target);
+        }
+      }, { rootMargin: '300px' });
+      mounts.forEach(function (m) { io.observe(m); });
+    } else {
+      mounts.forEach(loadDartPad);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupDartPads);
+  } else {
+    setupDartPads();
   }
 })();
 </script>
